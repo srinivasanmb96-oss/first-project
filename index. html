@@ -1,20 +1,21 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My First Website</title>
-    <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Website</title>
 </head>
-<body>
+<body style="font-family: Arial; text-align: center; background: #eaf4ff; padding: 40px;">
 
-    <h1>Welcome!</h1>
-    <h2>My First GitHub Project</h2>
+  <h1>Welcome!</h1>
+  <h2>My First GitHub Project</h2>
 
-    <p>Hello! My name is Srinivasan.</p>
-    <p>This is my first website.</p>
+  <p>Hello! My name is Srinivasan.</p>
+  <p>This is my first website.</p>
 
-    <button onclick="alert('Hello! Your button is working!')">
-        Click Me
-    </button>
+  <button onclick="alert('Hello! Your button is working!')"
+  style="padding: 15px; background: blue; color: white; border: none; border-radius: 10px;">
+    Click Me
+  </button>
 
 </body>
 </html>
