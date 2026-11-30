@@ -2,12 +2,12 @@
 <!DOCTYPE html>
 <html>
 <head>
-<link rel="stylesheet" href="style.css">
     <title>My First Website</title>
-
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+
     <h1>Welcome!</h1>
 
     <h2>My First GitHub Project</h2>
@@ -16,9 +16,9 @@
 
     <p>This is my first website.</p>
 
-    <button onclick="alert('Hello! Your website is working!')">
-    Click Me
-</button>
-<script src="script.js"></script>
+    <button onclick="alert('Hello Srinivasan! Your button is working!')">
+        Click Me
+    </button>
+
 </body>
 </html>
