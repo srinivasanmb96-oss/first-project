@@ -1,0 +1,19 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+</head>
+
+<body>
+    <h1>Welcome!</h1>
+
+    <h2>My First GitHub Project</h2>
+
+    <p>Hello! My name is Srinivasan.</p>
+
+    <p>This is my first website.</p>
+
+    <button>Click Me</button>
+</body>
+</html>
