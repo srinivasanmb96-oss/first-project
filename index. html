@@ -2,18 +2,17 @@
 <html>
 <head>
     <title>My First Website</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <h1>Welcome!</h1>
-
     <h2>My First GitHub Project</h2>
 
     <p>Hello! My name is Srinivasan.</p>
-
     <p>This is my first website.</p>
 
-    <button onclick="alert('My button works!')">
+    <button onclick="alert('Hello! Your button is working!')">
         Click Me
     </button>
 
