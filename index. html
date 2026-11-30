@@ -1,12 +1,8 @@
-
-
 <!DOCTYPE html>
 <html>
 <head>
     <title>My First Website</title>
-    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
     <h1>Welcome!</h1>
@@ -17,7 +13,7 @@
 
     <p>This is my first website.</p>
 
-    <button onclick="alert('Hello Srinivasan! Your button is working!')">
+    <button onclick="alert('My button works!')">
         Click Me
     </button>
 
