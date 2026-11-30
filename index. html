@@ -16,8 +16,9 @@
 
     <p>This is my first website.</p>
 
-    <button onclick="showMessage()">Click Me</button>
-
+    <button onclick="alert('Hello! Your website is working!')">
+    Click Me
+</button>
 <script src="script.js"></script>
 </body>
 </html>
