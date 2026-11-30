@@ -16,6 +16,8 @@
 
     <p>This is my first website.</p>
 
-    <button>Click Me</button>
+    <button onclick="showMessage()">Click Me</button>
+
+<script src="script.js"></script>
 </body>
 </html>
